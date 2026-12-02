@@ -1,0 +1,8 @@
+{
+  "name": "Petualangan Cuaca dan Musim",
+  "description": "Media Pembelajaran Interaktif (MPI) IPAS Kelas 4 SD tentang Cuaca dan Musim untuk layar sentuh Papan Interaktif Digital (PID).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
